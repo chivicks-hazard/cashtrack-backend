@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "firstName": "Sax",
+    "lastName": "Bircher",
+    "email": "sbircher0@google.nl",
+    "phoneNumber": "+48 930 469 3961",
+    "password": "password123"
+  },
+  {
+    "id": 2,
+    "firstName": "Madelle",
+    "lastName": "Derry",
+    "email": "mderry1@harvard.edu",
+    "phoneNumber": "+86 471 138 3044",
+    "password": "pass123word"
+  },
+  {
+    "id": 3,
+    "firstName": "Theresa",
+    "lastName": "Cours",
+    "email": "tcours2@bloglines.com",
+    "phoneNumber": "+86 435 294 3322",
+    "password": "abc123xyz"
+  },
+  {
+    "id": 4,
+    "firstName": "Margery",
+    "lastName": "Honnicott",
+    "email": "mhonnicott3@odnoklassniki.ru",
+    "phoneNumber": "+256 423 455 0727",
+    "password": "secure1pass"
+  },
+  {
+    "id": 5,
+    "firstName": "Duane",
+    "lastName": "Follen",
+    "email": "dfollen4@blogger.com",
+    "phoneNumber": "+62 294 217 8238",
+    "password": "dfollen123"
+  },
+  {
+    "id": 6,
+    "firstName": "Reuben",
+    "lastName": "Lalonde",
+    "email": "rlalonde5@loc.gov",
+    "phoneNumber": "+63 855 226 3409",
+    "password": "reuben2026"
+  },
+  {
+    "id": 7,
+    "firstName": "Fabe",
+    "lastName": "Ashelford",
+    "email": "fashelford6@google.ca",
+    "phoneNumber": "+66 435 388 6265",
+    "password": "fabe321pass"
+  },
+  {
+    "id": 8,
+    "firstName": "Linea",
+    "lastName": "Bonny",
+    "email": "lbonny7@godaddy.com",
+    "phoneNumber": "+1 205 586 8553",
+    "password": "linea777"
+  },
+  {
+    "id": 9,
+    "firstName": "Chrisy",
+    "lastName": "Doreward",
+    "email": "cdoreward8@google.de",
+    "phoneNumber": "+62 382 278 7727",
+    "password": "chrisy99"
+  },
+  {
+    "id": 10,
+    "firstName": "Therine",
+    "lastName": "MacAndrew",
+    "email": "tmacandrew9@ucoz.ru",
+    "phoneNumber": "+7 998 415 9676",
+    "password": "therine10"
+  }
+]
