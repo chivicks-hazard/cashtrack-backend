@@ -12,3 +12,9 @@ export function getFile(filePath: string): string {
   return fs.readFileSync(resolvedPath, "utf-8");
 }
 
+export function writeFile(filePath: string, content: string): void {
+  const resolvedPath = path.isAbsolute(filePath)
+    ? filePath
+    : path.resolve(__dirname, "..", filePath);
+  fs.writeFileSync(resolvedPath, content);
+}

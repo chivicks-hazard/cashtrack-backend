@@ -78,5 +78,13 @@
     "email": "tmacandrew9@ucoz.ru",
     "phoneNumber": "+7 998 415 9676",
     "password": "therine10"
+  },
+  {
+    "email": "jdoe@email.com",
+    "password": "asdfqwer",
+    "firstName": "John",
+    "lastName": "Doe",
+    "phoneNumber": "+86 471 138 3044",
+    "id": 11
   }
 ]
